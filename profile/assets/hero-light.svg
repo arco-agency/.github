@@ -1,0 +1,24 @@
+<svg width="1100" height="220" viewBox="0 0 1100 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Arco — open-source tools for coding agents">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#155e75"/>
+    </linearGradient>
+    <pattern id="dots" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.5" fill="#0f766e" fill-opacity="0.12"/>
+    </pattern>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1099" height="219" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+  <rect x="760" y="1" width="339" height="218" rx="14" fill="url(#dots)"/>
+
+  <rect x="0" y="58" width="6" height="104" rx="3" fill="url(#accent)"/>
+
+  <text x="56" y="100" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#1f2328" letter-spacing="0.2">Arco</text>
+  <text x="56" y="140" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#57606a" letter-spacing="0.3">Open-source tools for coding agents · skillchain · skills</text>
+
+  <rect x="56" y="160" width="120" height="3" rx="1.5" fill="url(#accent)"/>
+
+  <text x="858" y="112" font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="17" fill="#0f766e">$ skillchain verify</text>
+  <text x="858" y="140" font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="13" fill="#57606a">skills.lock.json</text>
+</svg>
